@@ -1,0 +1,29 @@
+=== Dijkstra algorithm with 3-heap ===
+Working time: 2.4e-06 seconds
+Shortest paths from the starting vertex: 
+
+Vertex: 1:
+ Distance 0
+ Predecessor: 0
+ Way: 1
+------------------------
+Vertex: 2:
+ Distance 2
+ Predecessor: 1
+ Way: 1 -> 2
+------------------------
+Vertex: 3:
+ Distance 3
+ Predecessor: 2
+ Way: 1 -> 2 -> 3
+------------------------
+Vertex: 4:
+ Distance 4
+ Predecessor: 1
+ Way: 1 -> 4
+------------------------
+Vertex: 5:
+ Distance 2
+ Predecessor: 1
+ Way: 1 -> 5
+------------------------
